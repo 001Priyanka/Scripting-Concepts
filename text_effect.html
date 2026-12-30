@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Text Effects - Hover, Pop-up, Blink</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+            font-size: 20px;
+        }
+
+        /* 1. Hover Effect */
+        .hover-text {
+            color: #2c3e50;
+            cursor: pointer;
+            transition: color 0.3s, background-color 0.3s;
+            padding: 4px 8px;
+        }
+
+        .hover-text:hover {
+            color: white;
+            background-color: #2980b9;
+        }
+
+        /* 2. Pop-up Effect*/
+        .popup-text {
+            display: inline-block;
+            color: green;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.25s ease;
+        }
+
+        .popup-text:hover {
+            transform: scale(1.3);
+        }
+
+        /* 3. Blink Effect */
+        .blink-text {
+            color: #c0392b;
+            font-weight: bold;
+            animation: blink 1s infinite;
+        }
+
+        @keyframes blink {
+            0%, 49% {
+                opacity: 1;
+            }
+            50%, 100% {
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <p>1. <span class="hover-text">Move your mouse here for the Hover effect</span></p>
+
+    <p>2. <span class="popup-text">Move your mouse here for the Pop-up effect</span></p>
+
+    <p>3. <span class="blink-text">This text keeps Blinking automatically</span></p>
+
+</body>
+</html>
